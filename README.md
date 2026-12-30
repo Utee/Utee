@@ -1,51 +1,132 @@
-<h1 align="center">Hi 👋, I'm Utee Jacob</h1>
-<h3 align="center">Software Developer · Business Developer · CTO @ Ciel Tech Ltd</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=utee&label=Profile%20views&color=c19a3f&style=flat" alt="utee" /> </p>
+# Hi, I'm Utee Jacob 👋
 
-<p align="left">
-<a href="https://x.com/UtibeAbasiJacob" target="blank"><img src="https://img.shields.io/twitter/follow/UtibeAbasiJacob?logo=twitter&style=for-the-badge" alt="utibeabasijacob" /></a>
-</p>
+### Software Developer | Business Developer | CTO at CIEL Tech Ltd
 
-- 🏢 CTO at **[Ciel Tech Ltd](https://vibegarage.app)** — building **VibeGarage**, a music platform for independent artists
-- 🛡️ Built **[PathGuard](https://pathguard.cieltech.org/)** — a free tool that verifies crypto addresses before you send, after I lost funds to a bad address myself
-- ⚽ Run **Castle Predictions** on Telegram (**[@UcastleBot](https://t.me/UcastleBot)**) — a football prediction bot powered by a Poisson goals model
-- 🐍 Core stack: **Python** (FastAPI, Django, Flask), **React/Vite**, **Supabase**, **Cloudflare Workers**
-- 🔐 Background in **cybersecurity and digital forensics**, ethical hacking (CEH V10)
-- 📫 Reach me at **uteejacob@gmail.com**
-- 🌐 Full portfolio: **[utee.github.io](https://utee.github.io)**
+I build software, develop business opportunities, and turn ideas into products that solve real-world problems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://x.com/UtibeAbasiJacob" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="utibeabasijacob" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/uteejacob/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="uteejacob" height="30" width="40" /></a>
-<a href="https://web.facebook.com/UtibeAbasiJacobUdoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="facebook" height="30" width="40" /></a>
-<a href="https://t.me/UteeJacob" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/telegram.svg" alt="telegram" height="30" width="40" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge)](https://utee.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uteejacob/)
+[![X](https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=x)](https://x.com/UtibeAbasiJacob)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail)](mailto:uteejacob@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/></a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="django" width="40" height="40"/></a>
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/></a>
-<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-<a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="vite" width="40" height="40"/></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-<a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40"/></a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/></a>
-<a href="https://workers.cloudflare.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflareworkers/cloudflareworkers-original.svg" alt="cloudflare workers" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-</p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=utee&show_icons=true&locale=en&layout=compact&theme=vue-dark" alt="utee" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=utee&show_icons=true&locale=en&theme=vue-dark" alt="utee" /></p>
+## 👨‍💻 About Me
 
-<!---
-Utee/Utee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a software developer and business development professional with a strong interest in building technology that solves practical problems.
+
+Currently, I'm the **CTO at CIEL Tech Ltd**, where I work on product development, technical strategy, and turning ideas into functional digital products.
+
+My experience combines backend engineering, product development, business strategy, and technology operations.
+
+- 🔭 Currently building and improving products at **CIEL Tech Ltd**.
+- 🛡️ Building **PathGuard**, a pre-send crypto safety platform designed to help users avoid costly transaction mistakes and suspicious addresses.
+- 🎵 Working on **VibeGarage**, a music platform connecting independent artists with their listeners.
+- 🧠 Interested in AI, cybersecurity, fintech, SaaS, and developer tools.
+- 🤝 Open to meaningful collaborations, partnerships, and opportunities.
+- 📚 Background in Cyber Security and Digital Forensics.
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ PathGuard
+**Pre-Send Crypto Safety, Built for Real Users.**
+
+A crypto safety platform designed to help users check wallet addresses and transaction details before sending funds. It also provides tools for developers and AI agents.
+
+- Website: [pathguard.cieltech.org](https://pathguard.cieltech.org)
+- GitHub: [PathGuard Web](https://github.com/Utee/pathguard-web)
+- MCP: [PathGuard MCP](https://github.com/Utee/pathguard-mcp)
+
+### 🎵 VibeGarage
+A music streaming platform built to give independent artists a place to share their music and earn from their work.
+
+- Website: [vibegarage.app](https://vibegarage.app)
+
+### 💳 PathGuard Pay
+A payment safety project exploring how AI can help assess payment transactions and identify potential risks.
+
+- GitHub: [PathGuard Pay MVP](https://github.com/Utee/pathguard-pay-mvp)
+
+### 🌍 CivicBridge
+A civic technology project focused on helping organisations document activities, manage evidence, and communicate their community impact.
+
+- GitHub: [CivicBridge](https://github.com/Utee/civicbridge)
+
+### 💼 Personal Portfolio
+Explore more about my work, experience, and projects.
+
+- [utee.github.io](https://utee.github.io)
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Backend Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=utee&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utee&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=utee&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, founders, business owners, and people building interesting things.
+
+- **Email:** uteejacob@gmail.com
+- **LinkedIn:** [Utee Jacob](https://www.linkedin.com/in/uteejacob/)
+- **X:** [@UtibeAbasiJacob](https://x.com/UtibeAbasiJacob)
+- **Telegram:** [@UteeJacob](https://t.me/UteeJacob)
+- **Portfolio:** [utee.github.io](https://utee.github.io)
+
+---
+
+<div align="center">
+
+**Building things that matter. One project at a time.**
+
+⭐ Thanks for visiting my profile!
+
+</div>
