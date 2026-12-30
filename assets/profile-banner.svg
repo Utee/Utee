@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Utee Jacob — Software Developer and Technology Builder</title>
+  <desc id="desc">A dark animated banner with a moving blue and violet glow, subtle orbiting nodes, and Utee Jacob's name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d18"/>
+      <stop offset="55%" stop-color="#101a2d"/>
+      <stop offset="100%" stop-color="#090d19"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity=".08"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity=".10"/>
+      <animate attributeName="x1" values="-1 0;1 0;-1 0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0 0;2 0;0 0" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity=".32"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glow)"/>
+  <circle cx="930" cy="145" r="210" fill="url(#orb)">
+    <animate attributeName="cx" values="900;1010;900" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="none" stroke="#60a5fa" stroke-opacity=".18">
+    <ellipse cx="950" cy="150" rx="190" ry="70" transform="rotate(-22 950 150)"/>
+    <ellipse cx="950" cy="150" rx="145" ry="105" transform="rotate(34 950 150)"/>
+    <ellipse cx="950" cy="150" rx="230" ry="120" transform="rotate(12 950 150)"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="780" cy="108" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1070" cy="210" r="4"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="970" cy="54" r="2.5"><animate attributeName="r" values="2.5;5;2.5" dur="3.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <path d="M0 250 C260 205 360 300 610 245 S970 190 1200 235" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="1.5"/>
+  <text x="82" y="126" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1">Utee Jacob</text>
+  <text x="85" y="170" fill="#a5b4fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="500" letter-spacing="2">SOFTWARE DEVELOPER  •  BUSINESS DEVELOPER</text>
+  <text x="85" y="211" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building useful technology, products and opportunities.</text>
+  <rect x="85" y="235" width="86" height="3" rx="2" fill="#38bdf8">
+    <animate attributeName="width" values="40;110;40" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
