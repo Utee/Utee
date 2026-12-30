@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+  <title id="title">Featured projects</title>
+  <desc id="desc">A dark animated strip highlighting PathGuard, VibeGarage, PathGuard Pay and CivicBridge.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/><stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="188" rx="20" fill="url(#panel)" stroke="#263449"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(34 32)">
+      <rect width="268" height="126" rx="14" fill="#121f33" stroke="#29466b"/>
+      <circle cx="28" cy="30" r="8" fill="#38bdf8"><animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="48" y="37" fill="#e2e8f0" font-size="21" font-weight="700">PathGuard</text>
+      <text x="20" y="75" fill="#94a3b8" font-size="14">Pre-send crypto safety</text>
+      <text x="20" y="99" fill="#60a5fa" font-size="12" letter-spacing="1.5">CHECK BEFORE YOU SEND</text>
+    </g>
+    <g transform="translate(324 32)">
+      <rect width="268" height="126" rx="14" fill="#1b1830" stroke="#514078"/>
+      <circle cx="28" cy="30" r="8" fill="#c084fc"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+      <text x="48" y="37" fill="#e2e8f0" font-size="21" font-weight="700">VibeGarage</text>
+      <text x="20" y="75" fill="#a1a1aa" font-size="14">Music for independent artists</text>
+      <text x="20" y="99" fill="#c4b5fd" font-size="12" letter-spacing="1.5">MUSIC • COMMUNITY</text>
+    </g>
+    <g transform="translate(614 32)">
+      <rect width="268" height="126" rx="14" fill="#102329" stroke="#28545b"/>
+      <circle cx="28" cy="30" r="8" fill="#2dd4bf"><animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="48" y="37" fill="#e2e8f0" font-size="21" font-weight="700">PathGuard Pay</text>
+      <text x="20" y="75" fill="#94a3b8" font-size="14">AI-assisted payment risk</text>
+      <text x="20" y="99" fill="#5eead4" font-size="12" letter-spacing="1.5">PAYMENT SAFETY</text>
+    </g>
+    <g transform="translate(904 32)">
+      <rect width="262" height="126" rx="14" fill="#242016" stroke="#5b4a2b"/>
+      <circle cx="28" cy="30" r="8" fill="#fbbf24"><animate attributeName="opacity" values="1;.45;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="48" y="37" fill="#e2e8f0" font-size="21" font-weight="700">CivicBridge</text>
+      <text x="20" y="75" fill="#a1a1aa" font-size="14">Civic impact &amp; evidence</text>
+      <text x="20" y="99" fill="#fcd34d" font-size="12" letter-spacing="1.5">COMMUNITY IMPACT</text>
+    </g>
+  </g>
+  <rect x="34" y="177" width="1132" height="2" rx="1" fill="#1e293b"/>
+  <rect x="34" y="177" width="190" height="2" rx="1" fill="url(#line)">
+    <animate attributeName="x" values="34;976;34" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
