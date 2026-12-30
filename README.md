@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm Utee Jacob 👋
+<img src="https://raw.githubusercontent.com/Utee/Utee/main/assets/profile-banner.svg" alt="Utee Jacob — Software Developer and Technology Builder" width="100%" />
 
-### Software Developer | Business Developer | CTO at CIEL Tech Ltd
-
-I build software, develop business opportunities, and turn ideas into products that solve real-world problems.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=Software+Developer;Backend+Engineer;Business+Developer;Technology+Builder" alt="Animated introduction" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge)](https://utee.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uteejacob/)
@@ -32,36 +30,30 @@ My experience combines backend engineering, product development, business strate
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I'm Building
 
-### 🛡️ PathGuard
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Utee/Utee/main/assets/project-showcase.svg" alt="Animated showcase of PathGuard, VibeGarage, PathGuard Pay and CivicBridge" width="100%" />
+</div>
+
+### 🛡️ [PathGuard](https://pathguard.cieltech.org)
 **Pre-Send Crypto Safety, Built for Real Users.**
 
 A crypto safety platform designed to help users check wallet addresses and transaction details before sending funds. It also provides tools for developers and AI agents.
 
-- Website: [pathguard.cieltech.org](https://pathguard.cieltech.org)
-- GitHub: [PathGuard Web](https://github.com/Utee/pathguard-web)
-- MCP: [PathGuard MCP](https://github.com/Utee/pathguard-mcp)
+- [Website](https://pathguard.cieltech.org) · [PathGuard Web](https://github.com/Utee/pathguard-web) · [PathGuard MCP](https://github.com/Utee/pathguard-mcp)
 
-### 🎵 VibeGarage
+### 🎵 [VibeGarage](https://vibegarage.app)
 A music streaming platform built to give independent artists a place to share their music and earn from their work.
 
-- Website: [vibegarage.app](https://vibegarage.app)
-
-### 💳 PathGuard Pay
+### 💳 [PathGuard Pay](https://github.com/Utee/pathguard-pay-mvp)
 A payment safety project exploring how AI can help assess payment transactions and identify potential risks.
 
-- GitHub: [PathGuard Pay MVP](https://github.com/Utee/pathguard-pay-mvp)
-
-### 🌍 CivicBridge
+### 🌍 [CivicBridge](https://github.com/Utee/civicbridge)
 A civic technology project focused on helping organisations document activities, manage evidence, and communicate their community impact.
 
-- GitHub: [CivicBridge](https://github.com/Utee/civicbridge)
-
-### 💼 Personal Portfolio
+### 💼 [Personal Portfolio](https://utee.github.io)
 Explore more about my work, experience, and projects.
-
-- [utee.github.io](https://utee.github.io)
 
 ---
 
